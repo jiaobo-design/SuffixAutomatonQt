@@ -95,7 +95,6 @@
     <ClCompile Include="suffixautomaton.cpp" />
     <ClCompile Include="suffixtree.cpp" />
     <QtRcc Include="mainwindow.qrc" />
-    <QtRcc Include="resource.qrc" />
     <QtUic Include="mainwindow.ui" />
     <QtMoc Include="mainwindow.h" />
     <ClCompile Include="mainwindow.cpp" />

@@ -5,8 +5,6 @@
 #include "suffixautomaton.h"
 #include "suffixtree.h"
 
-// 注意：这里用的是你 .ui 里生成的类名 mainwindowClass
-// 如果以后你把 <class> 改成了别的名字，要一起改。
 QT_BEGIN_NAMESPACE
 namespace Ui { class mainwindowClass; }
 QT_END_NAMESPACE
